@@ -413,15 +413,15 @@ produtos=carregar_dados()
 materiais={}
 opcao = -1
 menu = """
-================================
+==================================
 Precify - Sistema de Precificação
-================================
+==================================
 1. Cadastrar Novo Produto
 2. Consultar Todos os Produtos
 3. Remover Produto
 4. Atualizar Produto
 0. Sair
-================================
+==================================
 """
 
 while opcao != 0:
