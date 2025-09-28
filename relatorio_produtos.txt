@@ -1,0 +1,29 @@
+========================================
+    Relatório de Precificação de Produtos
+========================================
+
+----- PRODUTO #1: BRIGADEIRO -----
+  - Preço de Venda Unitário: R$ 1,75
+  - Rendimento: 25 unidades
+  - Taxa de Gastos Adicionais: 50.0%
+  - Margem de Lucro Aplicada: 150.0%
+
+  - Materiais Utilizados e Custos:
+    * leite condensado (usado 395.0 g) - Custo: R$ 8,00
+    * chocolate em pó (usado 50.0 g) - Custo: R$ 2,50
+    * manteiga (usado 20.0 g) - Custo: R$ 1,20
+
+----------------------------------------
+
+----- PRODUTO #2: PÃO DE ALHO -----
+  - Preço de Venda Unitário: R$ 1,56
+  - Rendimento: 10 uni
+  - Taxa de Gastos Adicionais: 30.0%
+  - Margem de Lucro Aplicada: 100.0%
+
+  - Materiais Utilizados e Custos:
+    * pão (usado 6.0 g) - Custo: R$ 3,00
+    * pasta de alho (usado 60.0 g) - Custo: R$ 3,00
+
+----------------------------------------
+

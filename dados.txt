@@ -1,0 +1,3 @@
+nome,preco_unitario,rendimento,unidade_rendimento,porcentagem_gastos,porcentagem_lucro,[(nome_material,qtd_pacote_material,qtd_usada_material,preco_pacote_material, unidade_material), (nome_material,qtd_pacote_material,qtd_usada_material,preco_pacote_material, unidade_material)]
+brigadeiro,1.7549999999999997,25,unidades,50.0,150.0,[(leite condensado,395.0,395.0,8.0,g),(chocolate em pó,200.0,50.0,10.0,g),(manteiga,200.0,20.0,12.0,g)]
+pão de alho,1.56,10,uni,30.0,100.0,[(pão,6.0,6.0,3.0,g),(pasta de alho,200.0,60.0,10.0,g)]
